@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box{
+    width: 30%;
+    height: 200px;
+    background-color: brown;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    row-gap: 20px;
+}
+
+.box{
+
+}
+@media(max-width:1024px){
+    .container{
+        justify-content: center;
+        gap: 20px;
+    }
+    .box{
+        background-color: blue;
+        width: 40%;
+    }
+    
+}
+@media(max-width:767px){
+    .box{
+        background-color: aqua;
+    }
+}
+@media(max-width:500px){
+    .box{
+        width: 90%;
+    }
+}
